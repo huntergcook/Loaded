@@ -112,3 +112,11 @@ body.morning .vig::before{content:"";position:absolute;inset:-10%;height:auto;op
 .btn.go.sm{color:#3a1704}#pick{gap:9px!important;padding:10px 12px}.unl small{display:block}
 .bigword.bing b{font-size:clamp(46px,min(15.5vw,21vh),124px)}
 @media (max-height:480px) and (orientation:landscape){#intro:not(.dawn){left:50%;top:0;padding:18px 20px;background:linear-gradient(90deg,transparent,rgba(10,2,5,.9) 22%,rgba(10,2,5,.97));align-content:center}#intro.on:not(.dawn){display:block}}
+
+/* one question at a time */
+.acts.solo{grid-template-columns:1fr}.acts [hidden]{display:none!important}
+#hpnext{position:absolute;top:0;bottom:0;width:0;background:repeating-linear-gradient(115deg,#fff 0 5px,#ffd34d 5px 10px);opacity:.92;transition:left .16s,width .16s;animation:bite .9s ease-in-out infinite}@keyframes bite{50%{opacity:.5}}#foe.dead #hpnext{opacity:1;animation:win .8s ease-in-out infinite;background:repeating-linear-gradient(115deg,#7dffe6 0 5px,#25e0c8 5px 10px)}#hpnum{z-index:2}
+.moreb{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;margin:12px 0 2px;padding:10px 14px;border-radius:13px;background:rgba(0,0,0,.3);color:#ffe9c4;font:700 14px/1.25 Nunito;text-align:left}.moreb b{font:400 13px Bungee;color:#7dffe6}.more[hidden]{display:none}
+.acts{transition:opacity .2s}.acts.veil{opacity:0;pointer-events:none}
+@keyframes win{50%{filter:brightness(1.35)}}
+.acts.solo .btn.go:not(:disabled){animation-name:rdy1}@keyframes rdy1{50%{transform:translateY(-2px);filter:brightness(1.07)}}
